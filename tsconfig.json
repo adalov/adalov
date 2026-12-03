@@ -29,7 +29,7 @@
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedIndexedAccess": true,
-    "noImplicitOverride": false,
+    "noImplicitOverride": true,
     "allowUnreachableCode": true,
     "skipLibCheck": true,
     "declaration": true,
