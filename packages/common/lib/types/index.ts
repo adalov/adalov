@@ -4,3 +4,6 @@ export type {
 export type {
     FunctionType
 } from './function.ts';
+export type {
+    DeepReadonly
+} from './object.ts';
